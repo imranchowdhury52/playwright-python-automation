@@ -15,3 +15,7 @@ This project demonstrates basic end-to-end web automation testing, API testing, 
 - Pytest HTML Report
 
 ---
+
+added screenshot feature section
+added report explanation
+added execution steps
