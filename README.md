@@ -1,12 +1,10 @@
 # Playwright Python Automation
 
-Simple UI and API automation testing project built using Playwright, Python, and Pytest.
-
-This project demonstrates basic browser automation, API testing, HTML reporting, and screenshot capture for failed test cases.
+Simple UI and API automation testing project built with Playwright, Python, and Pytest.
 
 ---
 
-# Technologies Used
+# Technologies
 
 - Python
 - Playwright
@@ -21,105 +19,61 @@ This project demonstrates basic browser automation, API testing, HTML reporting,
 ```text
 playwright-python-automation/
 
-│
 ├── tests/
-│   ├── test_login.py
-│   ├── test_cart.py
-│   ├── test_logout.py
-│   └── test_api.py
-│
 ├── reports/
 ├── screenshots/
-│
 ├── conftest.py
 ├── pytest.ini
 ├── requirements.txt
-├── README.md
-└── .gitignore
+└── README.md
 ```
 
 ---
 
-# Automated Test Scenarios
+# Test Scenarios
 
-## UI Automation
+## UI Tests
 
-- Valid login test
-- Add to cart functionality
-- Logout functionality
+- Login test
+- Add to cart test
+- Logout test
 
-## API Automation
+## API Test
 
-- GET request validation using public API
+- GET request validation
 
 ---
 
 # Features
 
-- Browser automation with Playwright
-- Pytest test execution
-- HTML report generation
-- Screenshot capture on failed tests
-- API testing with requests library
-- Simple and clean project structure
+- Browser automation
+- API testing
+- HTML reports
+- Screenshot capture on failure
 
 ---
 
-# Test Websites
+# Setup
 
-UI Automation:
-
-- https://www.saucedemo.com/
-
-API Testing:
-
-- https://jsonplaceholder.typicode.com/
-
----
-
-# Setup Instructions
-
-## Clone Repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
----
-
-## Navigate To Project
-
-```bash
-cd playwright-python-automation
-```
-
----
-
-# Create Virtual Environment
-
-## Windows PowerShell
+Create virtual environment:
 
 ```powershell
 python -m venv venv
 ```
 
-Activate virtual environment:
+Activate environment:
 
 ```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
----
-
-# Install Dependencies
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
----
-
-# Install Playwright Browsers
+Install Playwright browsers:
 
 ```bash
 playwright install
@@ -135,35 +89,23 @@ Run all tests:
 pytest
 ```
 
-Run tests with verbose output:
+Run with verbose output:
 
 ```bash
 pytest -v
 ```
 
-Run a specific test file:
-
-```bash
-pytest tests/test_login.py
-```
-
 ---
 
-# HTML Report
+# Reports
 
-After test execution, HTML report will be generated inside:
+HTML report is generated inside:
 
 ```text
 reports/report.html
 ```
 
-Open the file in browser to view test results.
-
----
-
-# Screenshot Capture
-
-If a test fails, screenshot will automatically be saved inside:
+Failed test screenshots are saved inside:
 
 ```text
 screenshots/
@@ -171,42 +113,13 @@ screenshots/
 
 ---
 
-# Example Test Coverage
+# Test Websites
 
-### Login Test
+UI Testing:
+- https://www.saucedemo.com/
 
-- Open login page
-- Enter credentials
-- Verify successful login
-
-### Cart Test
-
-- Login to application
-- Add product to cart
-- Verify cart badge count
-
-### Logout Test
-
-- Login to application
-- Logout from application
-- Verify user is redirected
-
-### API Test
-
-- Send GET request
-- Validate response status code
-- Verify response contains data
-
----
-
-# Future Improvements
-
-- Page Object Model (POM)
-- Parallel execution
-- CI/CD integration
-- Docker support
-- Allure reporting
-- Data-driven testing
+API Testing:
+- https://jsonplaceholder.typicode.com/
 
 ---
 
